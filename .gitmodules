@@ -1,0 +1,6 @@
+[submodule "PushMe-App"]
+	path = PushMe-App
+	url = https://github.com/phellarv/PushMe-App.git
+[submodule "PushMe-Server"]
+	path = PushMe-Server
+	url = https://github.com/phellarv/PushMe-Server.git
